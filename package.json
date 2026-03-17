@@ -2,7 +2,7 @@
   "name": "lucia-theme",
   "displayName": "Lucia Theme for VS Code",
   "description": "A personalized version of the default dark theme with Tailwind-inspired colors.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "lucialv",
   "engines": {
     "vscode": "^1.80.0"
@@ -24,6 +24,11 @@
         "label": "Lucia Theme",
         "uiTheme": "vs-dark",
         "path": "./themes/LuciaTheme.json"
+      },
+      {
+        "label": "Lucia Theme Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/LuciaThemePurple.json"
       }
     ]
   }
